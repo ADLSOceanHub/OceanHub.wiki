@@ -46,3 +46,7 @@ The descriptions of each property of the metadata is as follows:
 3. Add your endpoint under `backend/server/oceanhub/videos/views.py`, read up a little bit on Flask's endpoint setup in [here](http://flask.pocoo.org/docs/0.12/quickstart/#http-methods).
 4. Make sure you `jsonify` the response, we want to return a JSON-serialized response.
 5. Add tests to the endpoint, use the [How to Test your Flask Application](http://flask.pocoo.org/docs/1.0/testing/) to add the tests. Also, test your class / functions if you create them, for the code level tests, use Py.test, here is a quick intro to it: https://github.com/pluralsight/intro-to-pytest.
+
+### Deadline
+
+Initial soft-deadline is at August 14th, 2018, but if you need more time let us know. This is just to keep track of time.
