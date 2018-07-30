@@ -47,6 +47,8 @@ The descriptions of each property of the metadata is as follows:
 4. Make sure you `jsonify` the response, we want to return a JSON-serialized response.
 5. Add tests to the endpoint, use the [How to Test your Flask Application](http://flask.pocoo.org/docs/1.0/testing/) to add the tests. Also, test your class / functions if you create them, for the code level tests, use Py.test, here is a quick intro to it: https://github.com/pluralsight/intro-to-pytest.
 
-### Deadline
+## Additional Information
 
-Initial soft-deadline is at August 14th, 2018, but if you need more time let us know. This is just to keep track of time.
+- @scaraclette will be working on this mostly. But, if anybody would like to get involved, feel free to say so then we will try to divide the work.
+- Initial soft-deadline is at August 14th, 2018 for Part 1, but if you need more time let us know. This is just to keep track of time.
+
