@@ -41,8 +41,8 @@ The descriptions of each property of the metadata is as follows:
 
 ### Steps Overview
 
-1. Play around with either [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) or [PyCamHD](https://github.com/tjcrone/pycamhd) on a script somewhere. The PyCamHD library especially has a function where you can get a list of MOV files in the server. The link to get the files is under `https://rawdata.oceanobservatories.org/files/`.
-2. Once you are comfortable with working with the library, add it under requirements.txt under `backend/`.
+1. Play around with either [Beautiful Soup](https://www.crummy.com/software/BeautifulSoup/) or [PyCamHD](https://github.com/tjcrone/pycamhd) on a script somewhere. The PyCamHD library especially has a function where you can get a list of MOV files in the server. The link to get the files is under `https://rawdata.oceanobservatories.org/files/`. PyCamHD seems to suffice, but if you need to get something from Beautiful Soup, then that is fine.
+2. Once you are comfortable with working with the libraries, add them to `backend/requirements.txt`. Be aware that if you think you don't need all of them, don't add all of them.
 3. Add your endpoint under `backend/server/oceanhub/videos/views.py`, read up a little bit on Flask's endpoint setup in [here](http://flask.pocoo.org/docs/0.12/quickstart/#http-methods).
 4. Make sure you `jsonify` the response, we want to return a JSON-serialized response.
-5. Add tests to the endpoint, use the [How to Test your Flask Application](http://flask.pocoo.org/docs/1.0/testing/) to add the tests.
+5. Add tests to the endpoint, use the [How to Test your Flask Application](http://flask.pocoo.org/docs/1.0/testing/) to add the tests. Also, test your class / functions if you create them, for the code level tests, use Py.test, here is a quick intro to it: https://github.com/pluralsight/intro-to-pytest.
